@@ -34,6 +34,7 @@ header > .nav-bar{
   justify-content: space-between;
 }
 .hero{
+  justify-content: center;
   height: 450px;
   display: flex;
   gap: 50px;
@@ -60,7 +61,7 @@ header > .nav-bar{
 }
 .Random-info{
   padding: 40px;
-  height: 500px;
+  height: 400px;
 }
 .rand-title{
   font-size: 48px;
@@ -70,14 +71,22 @@ header > .nav-bar{
 .rand-items{
   display: flex;
   justify-content: space-evenly;
-  padding: 20px 200px;
+  padding: 20px 20px;
+  margin: 40px 200px;
 }
 .rand-items>div{
   display: flex;
   flex-direction: column;
-  border-radius: 20px;
+}
+.rand-pix{
   background-color: cornsilk;
-  border: 4px solid blue;
   width: 200px;
   height: 200px;
+  border-radius: 20px;
+  border: 4px solid blue;
+
+}
+.rand-item{
+  text-align: center;
+  padding: 10px;
 }
