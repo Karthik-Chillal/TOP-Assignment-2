@@ -163,3 +163,10 @@ header > .nav-bar{
   font-size: 22px;
   color: var(--sub-text);
 }
+footer{
+  height: 80px;
+  color: #E5E7EB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
