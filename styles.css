@@ -5,6 +5,7 @@
 *{
   margin: 0;
   padding: 0 ;
+  box-sizing: border-box;
 }
 body{
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -89,4 +90,76 @@ header > .nav-bar{
 .rand-item{
   text-align: center;
   padding: 10px;
+}
+.quotes{
+  background-color: #E5E7EB;
+  height: 400px;
+  width:100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.quotes-container{
+  /* height: 700px; */
+  width: 50%;
+}
+.quotes-text{
+  font-size: 36px;
+  color: #1F2937;
+  text-align: center;
+  padding: 10px 70px;
+}
+.author{
+  text-align: right;
+  font-size: 20px;
+}
+.ad{
+  height: 300px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.ad-box{
+  height: auto;
+  background-color: blue;
+  width: 70%;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+}
+.ad-text{
+  margin: 20px;
+  width: 70%;
+  flex: auto;
+}
+.ad-btn{
+  width: 30%;
+  flex: auto;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.ad-btn > button{
+  /* flex: auto; */
+  margin-bottom: 60px;
+  height: 50px;
+  width: 150px;
+  background-color: blue;
+  border: 3px solid white;
+  border-radius: 5px;
+  color: white;
+  font-weight: 900;
+  font-size: 20px;
+}
+.ad-main-text{
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--main-text);
+  margin-bottom: 10px;
+}
+.ad-sub-text{
+  font-size: 22px;
+  color: var(--sub-text);
 }
